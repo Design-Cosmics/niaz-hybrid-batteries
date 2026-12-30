@@ -1,0 +1,303 @@
+[
+ {
+  "slug": "hybrid-battery-replacement",
+  "icon": "battery",
+  "image": "stock-packs",
+  "title": "Hybrid battery replacement",
+  "short": "Genuine imported packs, fitted at our Karachi workshop or at your doorstep.",
+  "seo_title": "Hybrid Battery Replacement Service in Karachi",
+  "seo_desc": "Hybrid battery replacement for Toyota, Honda, Nissan, Lexus and Haval. Imported packs, free fitting and up to 5 years warranty on eligible batteries.",
+  "lead": "When a pack is past saving, we replace it with an imported unit matched to your model, year and battery type, then prove the result on a scanner.",
+  "when": [
+   "The hybrid system warning light keeps coming back",
+   "Fuel average has dropped and the engine runs more than it used to",
+   "The charge gauge jumps between full and empty"
+  ],
+  "steps": [
+   [
+    "Scan",
+    "We read the hybrid fault codes and check each block before recommending a battery."
+   ],
+   [
+    "Match",
+    "Battery type is confirmed against your model, year and chassis code."
+   ],
+   [
+    "Fit",
+    "The pack is swapped, terminals and cooling fan are cleaned, and codes are cleared."
+   ],
+   [
+    "Hand over",
+    "You see the final scan and receive an official warranty card. Then you pay."
+   ]
+  ],
+  "included": [
+   "Installation",
+   "Error code clearing",
+   "Hybrid fan and battery cleaning",
+   "Computer scan"
+  ],
+  "applies": [
+   "HEV"
+  ]
+ },
+ {
+  "slug": "hybrid-battery-diagnostics",
+  "icon": "scan",
+  "image": "pack-service",
+  "title": "Hybrid battery diagnostics",
+  "short": "Find out whether the battery is really the problem before you spend on one.",
+  "seo_title": "Hybrid Battery Diagnostics in Karachi",
+  "seo_desc": "Hybrid battery diagnostics with block voltage and internal resistance checks, so you know whether to repair, recondition or replace your hybrid battery.",
+  "lead": "Warning lights can come from the battery, its cooling fan, a sensor or the wiring. Diagnostics separate them.",
+  "when": [
+   "A hybrid or check-engine light has appeared",
+   "You were quoted for a new battery and want it confirmed",
+   "You are buying a used hybrid"
+  ],
+  "steps": [
+   [
+    "Read",
+    "Stored and live fault codes are pulled from the hybrid control unit."
+   ],
+   [
+    "Measure",
+    "Voltage and internal resistance are compared across the pack."
+   ],
+   [
+    "Explain",
+    "We show you the readings and what they mean for your car."
+   ]
+  ],
+  "included": [
+   "Fault code report",
+   "Voltage and IR readings",
+   "A clear recommendation"
+  ],
+  "applies": [
+   "HEV",
+   "MHEV"
+  ]
+ },
+ {
+  "slug": "abs-replacement",
+  "url": "/abs-replacement/",
+  "icon": "brake",
+  "image": "abs-unit",
+  "title": "ABS replacement",
+  "short": "Genuine imported ABS units with import certificate and warranty card.",
+  "seo_title": "ABS Replacement for Hybrid Cars in Pakistan",
+  "seo_desc": "Genuine imported ABS units for Toyota, Honda and Lexus hybrids, with free fitting, brake cleaning, code clearing and a warranty card.",
+  "lead": "Hybrid brakes rely on an electronic actuator. We fit genuine units imported from Japan, the UAE and Thailand, not repaired or locally used ones.",
+  "when": [
+   "ABS, brake or traction lights are on together",
+   "The pump behind the dashboard buzzes often",
+   "The brake pedal feels hard or uneven"
+  ],
+  "steps": [
+   [
+    "Diagnose",
+    "ABS fault codes are scanned so the unit is only changed if it is at fault."
+   ],
+   [
+    "Replace",
+    "A genuine imported unit is fitted, brakes are cleaned and the system is bled."
+   ],
+   [
+    "Test drive",
+    "A final inspection and test drive confirm the brakes work as they should."
+   ]
+  ],
+  "included": [
+   "ABS installation",
+   "Brake cleaning",
+   "ABS error clearing",
+   "Computer scan"
+  ],
+  "applies": [
+   "HEV"
+  ]
+ },
+ {
+  "slug": "battery-cell-replacement",
+  "icon": "cells",
+  "image": "cells-pack",
+  "title": "Battery cell replacement",
+  "short": "Module-level reconditioning when testing shows the rest of the pack is healthy.",
+  "seo_title": "Hybrid Battery Cell Replacement and Reconditioning",
+  "seo_desc": "Hybrid battery reconditioning and cell replacement in Pakistan. When it makes sense, when it does not, and how we decide after testing your pack.",
+  "lead": "In some cases a pack can be reconditioned instead of replaced. It depends on the battery's condition, the fault and what the diagnostics show.",
+  "when": [
+   "Diagnostics isolate the fault to a small number of modules",
+   "The remaining modules test close to each other",
+   "You want to compare reconditioning with a full replacement"
+  ],
+  "steps": [
+   [
+    "Test",
+    "Every module is measured so weak ones stand out."
+   ],
+   [
+    "Decide",
+    "If the pack is not a good candidate we tell you, and quote a replacement instead."
+   ],
+   [
+    "Rebuild",
+    "Weak modules are changed, the pack is balanced and the car is scanned again."
+   ]
+  ],
+  "included": [
+   "Module readings",
+   "Balancing after repair",
+   "Final scan"
+  ],
+  "applies": [
+   "HEV"
+  ]
+ },
+ {
+  "slug": "battery-balancing",
+  "icon": "balance",
+  "image": "stock-modules",
+  "title": "Battery balancing",
+  "short": "Brings the blocks in a pack back to an even state of charge.",
+  "seo_title": "Hybrid Battery Balancing Service",
+  "seo_desc": "Hybrid battery balancing evens out block voltages so the pack charges and discharges as one. Offered with battery cleaning and a computer scan.",
+  "lead": "A hybrid pack works as a chain. When a few blocks drift from the rest, the car limits the whole battery to protect them.",
+  "when": [
+   "Block voltages differ on the scan",
+   "The car sat unused for a long time",
+   "Modules were recently changed"
+  ],
+  "steps": [
+   [
+    "Compare",
+    "Block voltages are read under load and at rest."
+   ],
+   [
+    "Balance",
+    "Blocks are brought closer together using balancing software and equipment."
+   ],
+   [
+    "Verify",
+    "Readings are taken again so you can see the change."
+   ]
+  ],
+  "included": [
+   "Before and after readings",
+   "Battery cleaning"
+  ],
+  "applies": [
+   "HEV"
+  ]
+ },
+ {
+  "slug": "battery-cleaning",
+  "icon": "fan",
+  "image": "stock-racks",
+  "title": "Battery and fan cleaning",
+  "short": "Clears the dust that makes hybrid batteries run hot in our climate.",
+  "seo_title": "Hybrid Battery and Cooling Fan Cleaning",
+  "seo_desc": "Hybrid battery and cooling fan cleaning in Karachi. Dust-blocked airflow makes packs run hot. Cleaning is free with every battery we install.",
+  "lead": "Most hybrid packs are cooled by cabin air pulled through a small fan. Dust and lint block it, and heat is what ages a battery.",
+  "when": [
+   "You hear the fan behind the rear seat running loudly",
+   "The car has never had its battery fan cleaned",
+   "You carry passengers or luggage near the rear vent"
+  ],
+  "steps": [
+   [
+    "Open",
+    "The fan and duct are removed safely."
+   ],
+   [
+    "Clean",
+    "Fan, duct, vent filter and terminals are cleaned."
+   ],
+   [
+    "Check",
+    "Fan operation and battery temperature are checked on the scanner."
+   ]
+  ],
+  "included": [
+   "Fan and duct cleaning",
+   "Terminal cleaning"
+  ],
+  "applies": [
+   "HEV"
+  ]
+ },
+ {
+  "slug": "computerized-vehicle-scanning",
+  "icon": "laptop",
+  "image": "workshop-counter",
+  "title": "Computerized vehicle scanning",
+  "short": "A full electronic check of hybrid, ABS and engine systems.",
+  "seo_title": "Computerized Car Scanning for Hybrids",
+  "seo_desc": "Computerized vehicle scanning for hybrid cars: hybrid system, ABS and engine fault codes read, explained and cleared where appropriate.",
+  "lead": "One scan covers the hybrid system, ABS and engine, so related faults are not missed.",
+  "when": [
+   "More than one warning light is on",
+   "A fault was cleared elsewhere and returned",
+   "You want a check before a long trip"
+  ],
+  "steps": [
+   [
+    "Connect",
+    "The scanner reads every control unit it can reach."
+   ],
+   [
+    "Interpret",
+    "Codes are explained in plain language, not just printed."
+   ],
+   [
+    "Clear",
+    "Codes are cleared where the cause has been fixed."
+   ]
+  ],
+  "included": [
+   "All-system code read",
+   "Code clearing where appropriate"
+  ],
+  "applies": [
+   "HEV",
+   "MHEV"
+  ]
+ },
+ {
+  "slug": "hybrid-battery-health-inspection",
+  "icon": "pulse",
+  "image": "workshop-front-prius-aqua",
+  "title": "Battery health inspection",
+  "short": "Know how much life is left before a warning light tells you.",
+  "seo_title": "Hybrid Battery Health Inspection",
+  "seo_desc": "Hybrid battery health inspection with voltage, internal resistance and cooling checks. Useful before buying a used hybrid or planning a long trip.",
+  "lead": "A health inspection looks at a battery that still works and tells you how evenly it is ageing.",
+  "when": [
+   "You are buying or selling a used hybrid",
+   "Your hybrid is several years old and has never been tested",
+   "Fuel average is slipping without any warning light"
+  ],
+  "steps": [
+   [
+    "Inspect",
+    "Casing, terminals, fan and ducting are checked."
+   ],
+   [
+    "Test",
+    "Voltage and internal resistance are recorded."
+   ],
+   [
+    "Report",
+    "You get the readings and a plain answer: fine, watch it, or plan a replacement."
+   ]
+  ],
+  "included": [
+   "Voltage and IR test report",
+   "Cooling check"
+  ],
+  "applies": [
+   "HEV"
+  ]
+ }
+]

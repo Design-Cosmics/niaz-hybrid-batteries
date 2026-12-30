@@ -1,0 +1,27 @@
+{
+  "name": "Niaz Hybrid Battery",
+  "legal_name": "Niaz Hybrid Battery Centre",
+  "tagline": "Hybrid battery and ABS specialists, Karachi",
+  "phone": "0325-5545944",
+  "phone_e164": "+923255545944",
+  "whatsapp": "923255545944",
+  "email": "niazalikingkhan890@gmail.com",
+  "hours": "9:00 am to midnight, every day",
+  "hours_schema": "Mo-Su 09:00-23:59",
+  "facebook": "https://www.facebook.com/share/1BJ81NH7oi/",
+  "warranty_years": 5,
+  "geo": { "lat": 24.8346256, "lng": 67.0657498 },
+  "locations": [
+    { "city": "Karachi", "slug": "karachi", "type": "workshop", "label": "Main workshop", "address": "Shop 1, Building 1-C, 14th Commercial Street, DHA Phase II Extension, Karachi 75500", "map": "https://maps.app.goo.gl/BxvJZeRCaQ2DmbZAA", "text": "Diagnostics, battery and ABS replacement, and our battery stock, all at one address." },
+    { "city": "Rawalpindi", "slug": "rawalpindi", "type": "network", "label": "Distributor / seller" },
+    { "city": "Islamabad", "slug": "islamabad", "type": "network", "label": "Distributor / seller" },
+    { "city": "Lahore", "slug": "lahore", "type": "network", "label": "Distributor / seller" },
+    { "city": "Faisalabad", "slug": "faisalabad", "type": "network", "label": "Distributor / seller" }
+  ],
+  "facts": [
+    { "value": "5", "count": 5, "prefix": "Up to ", "suffix": " years", "label": "Official warranty on eligible batteries" },
+    { "value": "5", "count": 5, "suffix": " cities", "label": "Karachi workshop plus sellers in Rawalpindi, Islamabad, Lahore and Faisalabad" },
+    { "value": "7", "count": 7, "suffix": " days a week", "label": "Open 9:00 am to midnight" },
+    { "value": "0", "prefix": "Rs ", "label": "Advance payment. You pay after the work is done" }
+  ]
+}

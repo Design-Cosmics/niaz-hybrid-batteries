@@ -1,0 +1,72 @@
+{
+ "abs-stock": {
+  "w": 799,
+  "h": 1066,
+  "sw": 640
+ },
+ "abs-unit": {
+  "w": 1200,
+  "h": 1200,
+  "sw": 640
+ },
+ "cells-pack": {
+  "w": 846,
+  "h": 563,
+  "sw": 640
+ },
+ "pack-service": {
+  "w": 496,
+  "h": 362,
+  "sw": 495
+ },
+ "stock-modules": {
+  "w": 963,
+  "h": 1280,
+  "sw": 640
+ },
+ "stock-packs": {
+  "w": 963,
+  "h": 1280,
+  "sw": 640
+ },
+ "stock-racks": {
+  "w": 963,
+  "h": 1280,
+  "sw": 640
+ },
+ "workshop-aqua-night": {
+  "w": 1200,
+  "h": 1205,
+  "sw": 640
+ },
+ "workshop-counter": {
+  "w": 963,
+  "h": 1280,
+  "sw": 640
+ },
+ "workshop-front-crown": {
+  "w": 1200,
+  "h": 1600,
+  "sw": 640
+ },
+ "workshop-front-harrier-aqua": {
+  "w": 1200,
+  "h": 1109,
+  "sw": 640
+ },
+ "workshop-front-lexus-crown": {
+  "w": 1200,
+  "h": 1085,
+  "sw": 640
+ },
+ "workshop-front-prius-aqua": {
+  "w": 1200,
+  "h": 1424,
+  "sw": 640
+ },
+ "workshop-sienta": {
+  "w": 1200,
+  "h": 1296,
+  "sw": 640
+ }
+}
