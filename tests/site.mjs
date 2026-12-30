@@ -122,6 +122,21 @@ async function battery() {
   }
 }
 
+/** Animations must finish with everything visible, and must not run for people who turn motion off. */
+async function motion() {
+  const pg = await open("/");
+  await pg.evaluate(() => { const start = document.startViewTransition.bind(document); window.morphs = []; document.startViewTransition = (...a) => { const t = start(...a); t.ready.then(() => window.morphs.push(...document.getAnimations().map((x) => x.effect.pseudoElement)), () => {}); return t; }; });
+  await pg.locator(".rail").scrollIntoViewIfNeeded(); await pg.waitForTimeout(1600);
+  ok(await pg.evaluate(() => { const c = document.querySelector(".rail .car"), i = c.querySelector("img"), h = c.closest(".sec").querySelector("h2"); return getComputedStyle(c).opacity === "1" && ["0px", "none"].includes(getComputedStyle(i).translate) && h.getBoundingClientRect().height > 20 && ["0px", "none"].includes(getComputedStyle(h).translate); }), "car and heading settle in place");
+  await pg.click(".rail .car:nth-child(2) h3 a"); await pg.waitForURL(/toyota\/prius\/$/); await pg.waitForTimeout(900);
+  ok((await pg.evaluate(() => window.morphs)).some((x) => x?.includes("car-toyota-prius")), "card photo grows into the vehicle page");
+  await pg.context().close();
+  const still = await open("/", { reducedMotion: "reduce" });
+  const moving = await still.evaluate(() => document.getAnimations().filter((a) => a.effect.getComputedTiming().activeDuration > 1).map((a) => a.animationName ?? a.transitionProperty)); // the stylesheet cuts transitions to 0.01ms
+  ok(!moving.length, `no animation with reduced motion (${moving})`);
+  await still.context().close();
+}
+
 async function finder() {
   const h = await open("/"); await h.fill("#hs-q", "aqua"); await h.waitForSelector("#hs-o0"); 
   ok(await h.evaluate(() => { const r = document.getElementById("hs-o0").getBoundingClientRect(); return document.getElementById("hs-o0").contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)); }), "hero results are not covered");
@@ -197,7 +212,7 @@ async function ui() {
 }
 
 const guard = (name, fn) => fn().catch((e) => ok(false, `${name} stopped: ${e.message.split("\n")[0]}`));
-await Promise.all([guard("http", http), guard("api", api), guard("layout", layout), guard("finder", finder), guard("battery", battery), guard("directory", directory), guard("forms", forms), guard("ui", ui)]);
+await Promise.all([guard("http", http), guard("api", api), guard("layout", layout), guard("finder", finder), guard("battery", battery), guard("motion", motion), guard("directory", directory), guard("forms", forms), guard("ui", ui)]);
 await browser.close(); site.stop();
 console.log(`${passed} checks passed, ${fails.length} failed`);
 process.exit(fails.length ? 1 : 0);

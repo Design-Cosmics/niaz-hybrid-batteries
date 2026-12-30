@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import Crumbs from "@/components/Crumbs";
 import { More, WaBtn } from "@/components/Links";
 import { ServiceLinks } from "@/components/Services";
-import { CompatTag, Rail, VehiclePhoto } from "@/components/VehicleCard";
+import { CompatTag, PhotoMorph, Rail, VehiclePhoto } from "@/components/VehicleCard";
 import { AVAILABILITY, COMPAT, isPlugIn, POWERTRAINS, price, variantCompat } from "@/lib/labels";
 import { JsonLd, meta, serviceSchema } from "@/lib/seo";
 import { SERVICES } from "@/lib/site";
@@ -54,7 +54,7 @@ export default async function VehiclePage({ params }: Props) {
           <div className="row"><Link className="btn btn--main" href={quoteUrl(v)}>{isSupported ? "Request a quotation" : "Ask about this car"}</Link>
             <WaBtn text={`Hello Niaz Hybrid Battery, I would like ${isSupported ? "a battery quote for" : "to ask about"} my ${v.title}. Year: `}>WhatsApp inquiry</WaBtn></div>
         </div>
-        <figure className="veh__img"><VehiclePhoto v={v} eager />
+        <figure className="veh__img"><PhotoMorph id={v.id}><div className="car__stage"><VehiclePhoto v={v} eager /></div></PhotoMorph>
           {credit && <figcaption>Photo: <a href={credit.source} target="_blank" rel="noopener">{credit.author}</a>, {credit.license}, background removed</figcaption>}</figure>
       </div></section>
       <section className="sec sec--tight" aria-labelledby="var-h"><div className="wrap">

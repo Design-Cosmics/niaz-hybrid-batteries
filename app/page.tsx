@@ -34,6 +34,7 @@ export default function Home() {
             <source media="(max-width: 859px)" srcSet="/img/site/hero-m.webp" width={900} height={771} />
             <img src="/img/site/hero-2039.webp" width={2039} height={771} alt="Dark grey Toyota Aqua with two hybrid battery packs on the floor beside it" fetchPriority="high" />
           </picture>
+          <i className="lamp" aria-hidden="true" /><i className="lamp lamp--far" aria-hidden="true" />
         </div></div>
         <div className="wrap hero__in">
           <h1 className="caps"><span className="ln"><span>Powering</span></span> <span className="ln"><span>your hybrid.</span></span> <span className="ln hl"><span>Redefining</span></span> <span className="ln hl"><span>your drive.</span></span></h1>

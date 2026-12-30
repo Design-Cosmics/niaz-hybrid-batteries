@@ -48,11 +48,12 @@ export default function Motion() {
     // Page content arrives in pieces after an in-app navigation, so pick elements up whenever they appear.
     const seen = new WeakSet<Element>();
     const scan = () => {
-      for (const el of main.querySelectorAll("[data-reveal],[data-count]")) {
+      for (const el of main.querySelectorAll("[data-reveal],[data-count],.sec__head")) {
         if (seen.has(el)) continue;
         seen.add(el);
-        if (el.hasAttribute("data-reveal")) { if (still) el.classList.add("is-in"); else reveal.observe(el); }
-        else if (!still) count.observe(el);
+        if (el.hasAttribute("data-count")) { if (!still) count.observe(el); }
+        else if (still) el.classList.add("is-in");
+        else reveal.observe(el);
       }
     };
     scan();
